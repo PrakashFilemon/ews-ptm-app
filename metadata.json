@@ -1,0 +1,5 @@
+{
+  "name": "EWS-PTM Health Dashboard",
+  "description": "Early Warning System for Non-Communicable Diseases (PTM) featuring AI-driven risk analysis for COPD and Stroke, role-based access control, and geospatial health mapping.",
+  "requestFramePermissions": ["geolocation"]
+}
